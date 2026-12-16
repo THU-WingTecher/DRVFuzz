@@ -234,27 +234,21 @@ list and accepted implementation names.
 
 ## Citation
 
-If you use DRVFuzz in academic work, please cite both **DRVFuzz (USENIX Security '26)**
-and the upstream **RISCSmith (DAC 2026)** paper (complete metadata in
-[`CITATION.cff`](CITATION.cff)):
+If you use DRVFuzz in academic work, please cite our **USENIX Security '26**
+paper (complete metadata in [`CITATION.cff`](CITATION.cff)):
 
 ```bibtex
-@inproceedings{yu2026drvfuzz,
-  title     = {DRVFuzz: Data-Sensitive RISC-V CPU Fuzzing},
-  author    = {Yu, Zehong and Chen, Yuanliang and Yan, Zhen and Zhang, Xudong and Xian, Zhensheng and Jiang, Yu},
-  booktitle = {35th USENIX Security Symposium (USENIX Security 26)},
-  year      = {2026}
-}
-
-@inproceedings{zhang2026riscsmith,
-  title     = {RISCSmith: Finding RISC-V CPU Bugs via Rich Instruction Construction and On-the-fly Differential Analysis},
-  author    = {Zhang, Xudong and Chen, Yuanliang and Yu, Zehong and Yan, Zhen and Ma, Fuchen and Shi, Dalong and Jiang, Yu},
-  booktitle = {Proceedings of the 63rd ACM/IEEE Design Automation Conference (DAC '26)},
-  pages     = {1--7},
-  year      = {2026},
-  month     = jul,
-  doi       = {10.1145/3770743.3803916},
-  url       = {https://dl.acm.org/doi/10.1145/3770743.3803916}
+@inproceedings {drvfuzz,
+author = {Zehong Yu and Yuanliang Chen and Zhen Yan and Xudong Zhang and Zhensheng Xian and Yu Jiang},
+title = {{DRVFuzz}: {Data-Sensitive} {RISC-V} {CPU} Fuzzing},
+booktitle = {35th USENIX Security Symposium (USENIX Security 26)},
+year = {2026},
+isbn = {978-1-939133-58-8},
+address = {Baltimore, MD},
+pages = {2505--2521},
+url = {https://www.usenix.org/conference/usenixsecurity26/presentation/yu-zehong},
+publisher = {USENIX Association},
+month = aug
 }
 ```
 
