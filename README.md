@@ -11,23 +11,6 @@ The tool lives in `DRVFuzz/` and fetches its instruction model crates via Cargo
 from [`YzhDDDing/riscv-instruction-crates`](https://github.com/YzhDDDing/riscv-instruction-crates)
 (a fork of [`HardwareFuzz/riscv-instruction-crates`](https://github.com/HardwareFuzz/riscv-instruction-crates)).
 
-## Upstream & Attribution
-
-DRVFuzz is forked from and extends the **RISCSmith** framework (DAC 2026,
-DOI: [`10.1145/3770743.3803916`](https://doi.org/10.1145/3770743.3803916)):
-
-- Upstream fuzzing framework:
-  [`HardwareFuzz/riscv_fuzz_test`](https://github.com/HardwareFuzz/riscv_fuzz_test)
-- Upstream instruction modeling crates:
-  [`HardwareFuzz/riscv-instruction-crates`](https://github.com/HardwareFuzz/riscv-instruction-crates)
-  (forked with DRVFuzz data-sensitive extensions in
-  [`YzhDDDing/riscv-instruction-crates`](https://github.com/YzhDDDing/riscv-instruction-crates),
-  branch `drvfuzz`)
-
-On top of RISCSmith's RISC-V instruction construction and differential-testing
-infrastructure, DRVFuzz adds SDModel-based data-sensitive operand synthesis and
-transition/mode-guided feedback for exposing data-sensitive CPU bugs.
-
 ## Repository Layout
 
 - `DRVFuzz/` - Rust CLI crate and main implementation.
