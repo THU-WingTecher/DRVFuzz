@@ -1,3 +1,0 @@
-[cores]
-selected    = ["spike", "vex"]
-concurrency = 1

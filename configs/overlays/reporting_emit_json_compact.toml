@@ -1,8 +1,0 @@
-# Keep the machine-readable execution evidence required by the strict audit,
-# while avoiding duplicate human-readable reports for long CVA6 traces.
-[reporting]
-coverage_collection            = "off"
-emit_execution_json            = true
-emit_execution_markdown        = false
-delete_successful_pass_artifacts = false
-delete_successful_run_artifacts  = false

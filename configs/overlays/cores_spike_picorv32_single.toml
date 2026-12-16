@@ -1,3 +1,0 @@
-[cores]
-selected    = ["spike", "picorv32"]
-concurrency = 1

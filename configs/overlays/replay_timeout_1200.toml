@@ -1,4 +1,0 @@
-# Long replay budget for dual-hart simulators whose capsule/boot path can
-# legitimately take several minutes before the first trace event.
-[runtime]
-execution_timeout_seconds = 1200

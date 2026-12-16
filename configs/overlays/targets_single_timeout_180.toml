@@ -1,7 +1,0 @@
-[targets]
-reference_core = "spike"
-selected = []
-# A diff-spike case always launches the reference plus one target, so the
-# scheduler needs two worker slots even for a single target profile.
-concurrency = 2
-execution_timeout_seconds = 180

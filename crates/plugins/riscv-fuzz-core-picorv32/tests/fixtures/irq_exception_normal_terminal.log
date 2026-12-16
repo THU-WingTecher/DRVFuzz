@@ -1,3 +1,0 @@
-EXCEPTION: hart=0 EBREAK/UNSUPPORTED (PC=0x000014aa INSN=0x00000073)
-RVFI: hart=0 pc=0x000014aa insn=0x00000073 clk_start=1771 clk_end=1783 clk_span=13
-RVFI: hart=0 pc=0x00000010 insn=0x0202a10b clk_start=1783 clk_end=1787 clk_span=5 trap=0 intr=1

@@ -1,7 +1,0 @@
-# Cores overlay: pin the run to Spike vs Rocket only.
-# Useful for narrowing diff investigations to a known pair without
-# editing the base experiment file.
-[cores]
-selected                              = ["spike", "rocket"]
-concurrency                           = 4
-execution_timeout_seconds             = 600

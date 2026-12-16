@@ -1,7 +1,0 @@
-# Optional sweep overlay: allow a slow two-hart provider pass to finish while
-# retaining the normal matrix settings from each base configuration.
-[targets]
-reference_core = "spike"
-selected = []
-concurrency = 30
-execution_timeout_seconds = 1800

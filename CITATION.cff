@@ -1,46 +1,62 @@
 cff-version: 1.2.0
-title: "RISCSmith (riscv-fuzz-test)"
-message: "If you use this software in academic work, please cite the RISCSmith DAC 2026 paper."
+title: "DRVFuzz: Data-Sensitive RISC-V CPU Fuzzing"
+message: "If you use DRVFuzz in academic work, please cite both the DRVFuzz (USENIX Security '26) paper and the upstream RISCSmith (DAC 2026) paper."
 type: software
 license: AGPL-3.0-only
-repository-code: "https://github.com/HardwareFuzz/riscv_fuzz_test"
+repository-code: "https://github.com/YzhDDDing/DRVFuzz"
 authors:
-  - family-names: "Zhang"
-    given-names: "Xudong"
-  - family-names: "Chen"
-    given-names: "Yuanliang"
   - family-names: "Yu"
     given-names: "Zehong"
+  - family-names: "Chen"
+    given-names: "Yuanliang"
   - family-names: "Yan"
     given-names: "Zhen"
-  - family-names: "Ma"
-    given-names: "Fuchen"
-  - family-names: "Shi"
-    given-names: "Dalong"
+  - family-names: "Zhang"
+    given-names: "Xudong"
+  - family-names: "Xian"
+    given-names: "Zhensheng"
   - family-names: "Jiang"
     given-names: "Yu"
 preferred-citation:
   type: conference-paper
-  title: "RISCSmith: Finding RISC-V CPU Bugs via Rich Instruction Construction and On-the-fly Differential Analysis"
+  title: "DRVFuzz: Data-Sensitive RISC-V CPU Fuzzing"
   authors:
-    - family-names: "Zhang"
-      given-names: "Xudong"
-    - family-names: "Chen"
-      given-names: "Yuanliang"
     - family-names: "Yu"
       given-names: "Zehong"
+    - family-names: "Chen"
+      given-names: "Yuanliang"
     - family-names: "Yan"
       given-names: "Zhen"
-    - family-names: "Ma"
-      given-names: "Fuchen"
-    - family-names: "Shi"
-      given-names: "Dalong"
+    - family-names: "Zhang"
+      given-names: "Xudong"
+    - family-names: "Xian"
+      given-names: "Zhensheng"
     - family-names: "Jiang"
       given-names: "Yu"
-  collection-title: "Proceedings of the 63rd ACM/IEEE Design Automation Conference (DAC '26)"
+  collection-title: "35th USENIX Security Symposium (USENIX Security 26)"
   year: 2026
-  month: 7
-  start: 1
-  end: 7
-  doi: "10.1145/3770743.3803916"
-  url: "https://dl.acm.org/doi/10.1145/3770743.3803916"
+references:
+  - type: conference-paper
+    title: "RISCSmith: Finding RISC-V CPU Bugs via Rich Instruction Construction and On-the-fly Differential Analysis"
+    authors:
+      - family-names: "Zhang"
+        given-names: "Xudong"
+      - family-names: "Chen"
+        given-names: "Yuanliang"
+      - family-names: "Yu"
+        given-names: "Zehong"
+      - family-names: "Yan"
+        given-names: "Zhen"
+      - family-names: "Ma"
+        given-names: "Fuchen"
+      - family-names: "Shi"
+        given-names: "Dalong"
+      - family-names: "Jiang"
+        given-names: "Yu"
+    collection-title: "Proceedings of the 63rd ACM/IEEE Design Automation Conference (DAC '26)"
+    year: 2026
+    month: 7
+    start: 1
+    end: 7
+    doi: "10.1145/3770743.3803916"
+    url: "https://dl.acm.org/doi/10.1145/3770743.3803916"

@@ -1,8 +1,0 @@
-# OpenC910 is known to enter an unbounded terminal-loop on some generated
-# programs.  Keep this retry bounded while retaining enough time for a normal
-# dual-hart simulation and its trace parser.
-[targets]
-reference_core = "spike"
-selected = []
-concurrency = 30
-execution_timeout_seconds = 300

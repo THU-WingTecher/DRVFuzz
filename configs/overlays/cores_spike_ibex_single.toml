@@ -1,3 +1,0 @@
-[cores]
-selected    = ["spike", "ibex"]
-concurrency = 1

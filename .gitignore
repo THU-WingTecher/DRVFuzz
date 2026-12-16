@@ -1,36 +1,17 @@
-/target
-/temp
-/tmp
-/artifacts
-/.claude/
-/out
-/riscv_cores_bins
-/riscv_fuzz_plugins
-/dist
-/multhart_bugs_verify
-/crates/riscv-fuzz-plugin-api/out/
-/crates/riscv-fuzz-cli/temp/
-/crates/riscv-fuzz-cli/*.log
-/crates/riscv-fuzz-cli/*.csv
-/crates/riscv-fuzz-cli/crates/
-ibex_simple_system_pcount.csv
-ibex_simple_system.log
+# macOS
+.DS_Store
 
-/*.log
-/*.csv
+# Rust build output
+target/
+DRVFuzz/target/
 
-/run.memTrace
-/run.logTrace
+# Prebuilt RISC-V implementation binaries are distributed as GitHub Release assets.
+DRVFuzz/riscv_impls_bins/*
+!DRVFuzz/riscv_impls_bins/scripts/
+!DRVFuzz/riscv_impls_bins/scripts/**
 
-__pycache__/
-*.py[cod]
-/.replay_runs/
-
-# Local build/patch scaffolding and generated research artifacts.
-/.cargo/
-/target-alt/
-/encaps.traces
-/crates/riscv-fuzz-diff/artifacts/
-/crates/riscv-fuzz-diff/crates/
-
-/.vscode/
+# Local release-asset payloads can exceed GitHub's normal Git file-size limit.
+release_assets/*.tar
+release_assets/*.tar.gz
+release_assets/*.tgz
+release_assets/*.zip

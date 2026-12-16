@@ -1,9 +1,0 @@
-# Reporting overlay: emit human-readable + machine-readable artifacts
-# from every diff pass. Useful for debugging a specific failure with the
-# full evidence trail.
-[reporting]
-coverage_collection                   = "off"
-emit_execution_json                   = true
-emit_execution_markdown               = true
-delete_successful_pass_artifacts        = false
-delete_successful_run_artifacts       = false

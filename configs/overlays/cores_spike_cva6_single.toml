@@ -1,3 +1,0 @@
-[cores]
-selected    = ["spike", "cva6"]
-concurrency = 1

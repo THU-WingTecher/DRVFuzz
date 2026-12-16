@@ -1,9 +1,0 @@
-# XiangShan's single-hart trace parser can spend several minutes draining a
-# 2.5k-instruction RV64 stream. Keep its provider timeout separate from the
-# ordinary 180-second single-hart profiles, while retaining exactly two slots
-# for Spike plus the target.
-[targets]
-reference_core = "spike"
-selected = []
-concurrency = 2
-execution_timeout_seconds = 900

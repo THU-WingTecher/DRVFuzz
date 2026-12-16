@@ -1,3 +1,0 @@
-[cores]
-selected    = ["spike", "openc906"]
-concurrency = 1

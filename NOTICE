@@ -1,9 +1,20 @@
-RISCSmith - riscv-fuzz-test
-Copyright (c) 2026 RISCSmith Authors (Xudong Zhang, Yuanliang Chen, Zehong Yu, Zhen Yan, Fuchen Ma, Dalong Shi, Yu Jiang)
+DRVFuzz - Data-Sensitive RISC-V CPU Fuzzing
+Copyright (c) 2026 DRVFuzz Authors (Zehong Yu, Yuanliang Chen, Zhen Yan, Xudong Zhang, Zhensheng Xian, Yu Jiang)
 
 This project is licensed under the GNU Affero General Public License v3.0 only (AGPL-3.0-only).
 See the LICENSE file in the repository root for the full license text.
 
-Repository: https://github.com/HardwareFuzz/riscv_fuzz_test
-Paper: RISCSmith: Finding RISC-V CPU Bugs via Rich Instruction Construction and On-the-fly Differential Analysis (DAC 2026)
-DOI: https://doi.org/10.1145/3770743.3803916
+Repository: https://github.com/YzhDDDing/DRVFuzz
+Paper: DRVFuzz: Data-Sensitive RISC-V CPU Fuzzing (USENIX Security '26)
+
+Upstream Attribution:
+This repository is a fork of and extends RISCSmith (`HardwareFuzz/riscv_fuzz_test`)
+and depends on a fork of `HardwareFuzz/riscv-instruction-crates`:
+
+  RISCSmith - riscv-fuzz-test
+  Copyright (c) 2026 RISCSmith Authors (Xudong Zhang, Yuanliang Chen, Zehong Yu, Zhen Yan, Fuchen Ma, Dalong Shi, Yu Jiang)
+  Repository: https://github.com/HardwareFuzz/riscv_fuzz_test
+  Dependency: https://github.com/HardwareFuzz/riscv-instruction-crates
+  Paper: RISCSmith: Finding RISC-V CPU Bugs via Rich Instruction Construction and On-the-fly Differential Analysis (DAC 2026)
+  DOI: https://doi.org/10.1145/3770743.3803916
+  License: GNU Affero General Public License v3.0 only (AGPL-3.0-only)

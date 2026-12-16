@@ -1,9 +1,0 @@
-# Reporting overlay: enable light coverage collection on every diff pass.
-# Layers on top of any diff / diff_spike base experiment to
-# add coverage feedback to the run.
-[reporting]
-coverage_collection                   = "light"
-emit_execution_json                   = false
-emit_execution_markdown               = false
-delete_successful_pass_artifacts        = true
-delete_successful_run_artifacts       = true

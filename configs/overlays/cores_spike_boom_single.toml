@@ -1,3 +1,0 @@
-[cores]
-selected    = ["spike", "boom"]
-concurrency = 1
